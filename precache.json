@@ -1,5 +1,5 @@
 {
- "version": "db94729da59e9bc1",
+ "version": "8eaa723c0f559a4a",
  "files": [
   {
    "path": "app.js",
@@ -68,8 +68,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "f546345cf7d7c8bc2ad1bcbf1fe1f850d891a4e20e6851b723bfc6ee9f9c4e13",
-   "size": 4666
+   "sha256": "588cab50a36a2145a5a9ea8c3e74b6bfbce3d12f6f9e83278b8d2fa588cb63fc",
+   "size": 5485
   },
   {
    "path": "judge.html",
@@ -203,7 +203,7 @@
   },
   {
    "path": "sw.js",
-   "sha256": "4ce54bd5e6d22aa51c6b934a1f032d70de1e31b3a0080fd8d21fee2c9862f54a",
+   "sha256": "8c273a63e234acc9686d0b2819e138718fae35096e3c4c16d5149bf45338f442",
    "size": 2375
   },
   {

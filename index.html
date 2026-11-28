@@ -69,7 +69,17 @@
 import { fetchBytes } from './lib/models.js';
 import { chosen } from './app.js';
 
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js', { type: 'module' }).catch(() => {});
+// Nouvelle version publiée : le service worker l'installe en arrière-plan puis prend la main (skipWaiting + claim) ; on recharge
+// pour l'afficher, sinon l'onglet ou l'appli reprise depuis l'arrière-plan garde l'ancienne. Pas au premier lancement (aucun
+// contrôleur avant), ni pendant un traitement (on attend sa fin). Vérification à chaque retour au premier plan.
+if ('serviceWorker' in navigator) {
+  const had = !!navigator.serviceWorker.controller;
+  const go = () => (/Traitement en cours/.test(document.getElementById('list')?.textContent ?? '') ? setTimeout(go, 2000) : location.reload());
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) go(); });
+  navigator.serviceWorker.register('./sw.js', { type: 'module' })
+    .then((r) => document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') r.update().catch(() => {}); }))
+    .catch(() => {});
+}
 navigator.storage?.persist?.().catch(() => {});
 
 // Point de vigilance 5 : iOS peut effacer le cache du modèle. On le vérifie à chaque lancement.
