@@ -1,5 +1,5 @@
 {
- "version": "fed2554db3518002",
+ "version": "db94729da59e9bc1",
  "files": [
   {
    "path": "app.js",
@@ -78,8 +78,8 @@
   },
   {
    "path": "lib/backdrop.js",
-   "sha256": "f7ed0f1076ec2421612e87ce9a2b799659e355089f508d630ee7a6bf8e6bd7ae",
-   "size": 24440
+   "sha256": "e0898d61de023330aea16866a55190a7a092a76744e2eaa8decba37722acbb1e",
+   "size": 23919
   },
   {
    "path": "lib/diag.js",
@@ -100,6 +100,11 @@
    "path": "lib/face.js",
    "sha256": "67093d6948fbbc494e3d4cd40735aac95b0316b9647efc59ebdbdbed32334d6f",
    "size": 2574
+  },
+  {
+   "path": "lib/limewash.js",
+   "sha256": "ff5652d749140f7d9e09629bef922ed6ad604627552ca24af0065a867fac6c4d",
+   "size": 27599
   },
   {
    "path": "lib/models.js",
@@ -123,8 +128,8 @@
   },
   {
    "path": "lib/retouch.js",
-   "sha256": "e507926e97d88d036338e932d0d750124310537ab4ee8ade4925e50c52ecc002",
-   "size": 29894
+   "sha256": "b4d595042d8ab2364f0b3c122a0644c4d01238255d588c5a725e4616d5e39cc7",
+   "size": 28561
   },
   {
    "path": "lib/store.js",
@@ -198,7 +203,7 @@
   },
   {
    "path": "sw.js",
-   "sha256": "ea4eae67e9966f2abb8016365f69f7e8da77fa21457cf8c04ec2605974a002ca",
+   "sha256": "4ce54bd5e6d22aa51c6b934a1f032d70de1e31b3a0080fd8d21fee2c9862f54a",
    "size": 2375
   },
   {
